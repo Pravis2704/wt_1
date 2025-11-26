@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Validation Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Sign Up</h1>
+
+    <form id="signupForm" novalidate>
+      <label>
+        Full name
+        <input type="text" id="name" name="name" placeholder="John Doe" required />
+        <small class="error" id="nameError"></small>
+      </label>
+
+      <label>
+        Email
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        <small class="error" id="emailError"></small>
+      </label>
+
+      <label>
+        Password
+        <input type="password" id="password" name="password" placeholder="At least 6 characters" required />
+        <small class="error" id="passwordError"></small>
+      </label> <br>
+
+      <label>
+        Confirm password
+        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Repeat password" required />
+        <small class="error" id="confirmPasswordError"></small>
+      </label> <br>
+
+      <label>
+        Age
+        <input type="number" id="age" name="age" min="18" max="100" placeholder="18" required />
+        <small class="error" id="ageError"></small>
+      </label> <br>
+
+      <label>
+        Phone
+        <input type="tel" id="phone" name="phone" placeholder="10 digits" required />
+        <small class="error" id="phoneError"></small>
+      </label><br>
+
+      <button type="submit" class="btn">Create account</button><br>
+
+      <div id="successMessage" class="success" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
